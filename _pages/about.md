@@ -44,7 +44,7 @@ Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ied
 
 ECON 7703: Empirical Trade and Development. PhD.
 
-ECON 3380 / GLBL 4102 / EP&E 4314: Emerging Markets. Undergraduate.
+ECON 3380 / GLBL 4102 / EP&E 2400: Emerging Markets. Undergraduate.
 
 ### Keynotes
 
