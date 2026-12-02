@@ -24,13 +24,15 @@ Bobak Pakzad-Hurson. Cowles paper <a href="https://elischolar.library.yale.edu/c
 
 <a href="https://mayarapfs.github.io/papers/Support_ScaleUp.pdf" target="_blank">Office Support and Firm Scale-up in Brazil</a>, with Rodimiro Rodrigo.
 
-#### Research developed with AI Systems
+#### Research Developed with AI Systems
 
 <a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://www.youtube.com/watch?v=1LB7A4rYcEw" target="_blank">Summary video</a>.
 
-### Selected work in progress
+### Selected Research in Progress
 
 Racing for Rents: Allocation by Arrival and the Organization of Trade, with Santiago Fernández-Chacón, Jorge Florez and Diego Jiménez-Hernández. <span style="color: #4A90C2;">Draft available.</span>
+
+Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ieda Matavelli. <span style="color: #4A90C2;">Draft available.</span>
 
 ### Publications
 
