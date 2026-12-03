@@ -38,7 +38,7 @@ Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ied
 
 ### Research Developed with AI Systems
 
-<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://www.youtube.com/watch?v=1LB7A4rYcEw" target="_blank">Summary video</a>.
+<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://youtu.be/-tK-OqOs3CA" target="_blank">Summary video</a>.
 
 ### Keynotes
 
