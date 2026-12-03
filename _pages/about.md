@@ -34,7 +34,7 @@ Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ied
 
 <a href="https://mayarapfs.github.io/papers/favela_preferences_main.pdf" target="_blank">Employment Preferences of _Favela_ Residents</a>, with Beatriz Marcoje, Ieda Matavelli, and Maria Clara Rodrigues. <em>AEA Papers and Proceedings 2026, 116: 156–161</em>. <a href="https://mayarapfs.github.io/papers/favela_preferences_appendix.pdf" target="_blank">Appendix</a>. <a href="https://www.aeaweb.org/articles?id=10.1257/pandp.20261045" target="_blank"> Data and code</a>.
 
-<a href="https://mayarapfs.github.io/papers/MTO_ms_AER.pdf" target="_blank">Tax Administration versus Tax Rates: Evidence from Corporate Taxation in Indonesia</a>, with M. Chatib Basri, Rema Hanna, and Benjamin Olken. <em>American Economic Review </em> 2021, 111 (12): 3827-71. <a href="https://mayarapfs.github.io/papers/MTO_appendix.pdf" target="_blank">Appendix</a>. Summary <a href="https://www.youtube.com/watch?v=g7uTn51kI14" target="_blank">video</a>.
+<a href="https://mayarapfs.github.io/papers/MTO_ms_AER.pdf" target="_blank">Tax Administration versus Tax Rates: Evidence from Corporate Taxation in Indonesia</a>, with M. Chatib Basri, Rema Hanna, and Benjamin Olken. <em>American Economic Review </em> 2021, 111 (12): 3827-71. <a href="https://mayarapfs.github.io/papers/MTO_appendix.pdf" target="_blank">Appendix</a>. Summary <a href="https://youtu.be/-tK-OqOs3CA" target="_blank">video</a>.
 
 ### Research Developed with AI Systems
 
