@@ -11,7 +11,7 @@ I study how international trade and market reforms reshape the organization of f
 
 ### Working Papers
 
-<a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115.pdf" target="_blank">Trade, Labor Market Concentration, and Wages</a>. Resubmitted (2nd round) to the <em>American Economic Review</em>. NBER paper <a href="https://www.nber.org/papers/w35018" target="_blank">35018</a>. <a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115_appendix.pdf" target="_blank">Appendix</a>. 
+<a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115.pdf" target="_blank">Trade, Labor Market Concentration, and Wages</a>. Resubmitted 2nd round revision to the <em>American Economic Review</em>. NBER paper <a href="https://www.nber.org/papers/w35018" target="_blank">35018</a>. <a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115_appendix.pdf" target="_blank">Appendix</a>. 
 
 <a href="https://mayarapfs.github.io/papers/Outsourcing_Young_Entry_main.pdf" target="_blank">Domestic Outsourcing and Young-worker Entry into the Formal Sector</a>, with Michael B. Wong. <a href="https://mayarapfs.github.io/papers/Outsourcing_Young_Entry_appendix.pdf" target="_blank">Appendix</a>. NBER paper <a href="https://www.nber.org/papers/w34172" target="_blank">34172</a>.
 
@@ -30,25 +30,25 @@ Racing for Rents: Allocation by Arrival and the Organization of Trade, with Sant
 
 Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ieda Matavelli. <span style="color: #4A90C2;">Draft available.</span>
 
-### Research Developed with AI Systems
-
-<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://www.youtube.com/watch?v=1LB7A4rYcEw" target="_blank">Summary video</a>.
-
 ### Publications
 
 <a href="https://mayarapfs.github.io/papers/favela_preferences_main.pdf" target="_blank">Employment Preferences of _Favela_ Residents</a>, with Beatriz Marcoje, Ieda Matavelli, and Maria Clara Rodrigues. <em>AEA Papers and Proceedings 2026, 116: 156–161</em>. <a href="https://mayarapfs.github.io/papers/favela_preferences_appendix.pdf" target="_blank">Appendix</a>. <a href="https://www.aeaweb.org/articles?id=10.1257/pandp.20261045" target="_blank"> Data and code</a>.
 
 <a href="https://mayarapfs.github.io/papers/MTO_ms_AER.pdf" target="_blank">Tax Administration versus Tax Rates: Evidence from Corporate Taxation in Indonesia</a>, with M. Chatib Basri, Rema Hanna, and Benjamin Olken. <em>American Economic Review </em> 2021, 111 (12): 3827-71. <a href="https://mayarapfs.github.io/papers/MTO_appendix.pdf" target="_blank">Appendix</a>. Summary <a href="https://www.youtube.com/watch?v=g7uTn51kI14" target="_blank">video</a>.
 
+### Research Developed with AI Systems
+
+<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://www.youtube.com/watch?v=1LB7A4rYcEw" target="_blank">Summary video</a>.
+
+### Keynotes
+
+<a href="https://mayarapfs.github.io/papers/Keynote_SupplySide_2026.pdf" target="_blank">The Labor Supply Side of Informality</a>. Conferencia sobre empleo y formalidad, El Colegio de México, Sep 2026.
+
 ### Teaching
 
 ECON 7703: Empirical Trade and Development. PhD.
 
 ECON 3380 / GLBL 4102 / EP&E 2400: Emerging Markets. Undergraduate.
-
-### Keynotes
-
-<a href="https://mayarapfs.github.io/papers/Keynote_SupplySide_2026.pdf" target="_blank">The Labor Supply Side of Informality</a>. Conferencia sobre empleo y formalidad, El Colegio de México, Sep 2026.
 
 ### Selected media
 
