@@ -23,14 +23,14 @@ I study how international trade and market reforms reshape the organization of f
 
 <a href="https://mayarapfs.github.io/papers/Constructing_Structural_Change.pdf" target="_blank">Constructing Structural Change</a>, with Julieta Caunedo and Kristina Manysheva.
 
-Racing for Rents: Allocation by Arrival and the Organization of Trade, with Santiago Fernández-Chacón, Jorge Florez and Diego Jiménez-Hernández. <span style="color: #4A90C2;">Draft available.</span>
-
 <a href="https://mayarapfs.github.io/papers/Support_ScaleUp.pdf" target="_blank">Office Support and Firm Scale-up in Brazil</a>, with Rodimiro Rodrigo.
-
-Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ieda Matavelli. <span style="color: #4A90C2;">Draft available.</span>
 
 <a href="https://mayarapfs.github.io/papers/Wage_Transparency_RDD.pdf" target="_blank">Wage Gap Disclosure in the Tropics</a>, with Pablo Castro, Ieda Matavelli and
 Bobak Pakzad-Hurson. Cowles paper <a href="https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=3923&context=cowles-discussion-paper-series" target="_blank">2517</a>. <a href="https://mayarapfs.github.io/papers/relatorio-de-avaliacao-lei-igualdade-salarial.pdf" target="_blank">Policy brief</a>
+
+Racing for Rents: Allocation by Arrival and the Organization of Trade, with Santiago Fernández-Chacón, Jorge Florez and Diego Jiménez-Hernández. <span style="color: #4A90C2;">Draft available.</span>
+
+Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ieda Matavelli. <span style="color: #4A90C2;">Draft available.</span>
 
 ##### Developed with AI Systems
 
