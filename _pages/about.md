@@ -11,34 +11,36 @@ I study how international trade and market reforms reshape the organization of f
 
 ### Working Papers
 
+#### Under peer review
+
 <a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115.pdf" target="_blank">Trade, Labor Market Concentration, and Wages</a>. Second-round revision submitted to the <em>American Economic Review</em>. NBER paper <a href="https://www.nber.org/papers/w35018" target="_blank">35018</a>. <a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115_appendix.pdf" target="_blank">Appendix</a>. 
 
 <a href="https://mayarapfs.github.io/papers/Outsourcing_Young_Entry_main.pdf" target="_blank">Domestic Outsourcing and Young-worker Entry into the Formal Sector</a>, with Michael B. Wong. <a href="https://mayarapfs.github.io/papers/Outsourcing_Young_Entry_appendix.pdf" target="_blank">Appendix</a>. NBER paper <a href="https://www.nber.org/papers/w34172" target="_blank">34172</a>.
 
 <a href="https://mayarapfs.github.io/papers/Outsourcing_Displacement_main.pdf" target="_blank">The Displacement Effects of Domestic Outsourcing</a>, with Michael B. Wong. <a href="https://mayarapfs.github.io/papers/Outsourcing_Displacement_appendix.pdf" target="_blank">Appendix</a>. NBER paper <a href="https://www.nber.org/papers/w35584" target="_blank">35584</a>. 
 
-<a href="https://mayarapfs.github.io/papers/Wage_Transparency_RDD.pdf" target="_blank">Wage Gap Disclosure in the Tropics</a>, with Pablo Castro, Ieda Matavelli and
-Bobak Pakzad-Hurson. Cowles paper <a href="https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=3923&context=cowles-discussion-paper-series" target="_blank">2517</a>. <a href="https://mayarapfs.github.io/papers/relatorio-de-avaliacao-lei-igualdade-salarial.pdf" target="_blank">Policy brief</a>
+##### In preparation for submission
 
 <a href="https://mayarapfs.github.io/papers/Constructing_Structural_Change.pdf" target="_blank">Constructing Structural Change</a>, with Julieta Caunedo and Kristina Manysheva.
 
-<a href="https://mayarapfs.github.io/papers/Support_ScaleUp.pdf" target="_blank">Office Support and Firm Scale-up in Brazil</a>, with Rodimiro Rodrigo.
-
-### Selected Papers in Progress
-
 Racing for Rents: Allocation by Arrival and the Organization of Trade, with Santiago Fernández-Chacón, Jorge Florez and Diego Jiménez-Hernández. <span style="color: #4A90C2;">Draft available.</span>
 
+<a href="https://mayarapfs.github.io/papers/Support_ScaleUp.pdf" target="_blank">Office Support and Firm Scale-up in Brazil</a>, with Rodimiro Rodrigo.
+
 Sorting and Rationing at the Margin of Informality, with Beatriz Marcoje and Ieda Matavelli. <span style="color: #4A90C2;">Draft available.</span>
+
+<a href="https://mayarapfs.github.io/papers/Wage_Transparency_RDD.pdf" target="_blank">Wage Gap Disclosure in the Tropics</a>, with Pablo Castro, Ieda Matavelli and
+Bobak Pakzad-Hurson. Cowles paper <a href="https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=3923&context=cowles-discussion-paper-series" target="_blank">2517</a>. <a href="https://mayarapfs.github.io/papers/relatorio-de-avaliacao-lei-igualdade-salarial.pdf" target="_blank">Policy brief</a>
+
+##### Developed with AI Systems
+
+<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://youtu.be/-tK-OqOs3CA" target="_blank">Summary video</a>.
 
 ### Publications
 
 <a href="https://mayarapfs.github.io/papers/favela_preferences_main.pdf" target="_blank">Employment Preferences of _Favela_ Residents</a>, with Beatriz Marcoje, Ieda Matavelli, and Maria Clara Rodrigues. <em>AEA Papers and Proceedings 2026, 116: 156–161</em>. <a href="https://mayarapfs.github.io/papers/favela_preferences_appendix.pdf" target="_blank">Appendix</a>. <a href="https://www.aeaweb.org/articles?id=10.1257/pandp.20261045" target="_blank"> Data and code</a>.
 
 <a href="https://mayarapfs.github.io/papers/MTO_ms_AER.pdf" target="_blank">Tax Administration versus Tax Rates: Evidence from Corporate Taxation in Indonesia</a>, with M. Chatib Basri, Rema Hanna, and Benjamin Olken. <em>American Economic Review </em> 2021, 111 (12): 3827-71. <a href="https://mayarapfs.github.io/papers/MTO_appendix.pdf" target="_blank">Appendix</a>. Summary <a href="https://youtu.be/-tK-OqOs3CA" target="_blank">video</a>.
-
-### Research Developed with AI Systems
-
-<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://youtu.be/-tK-OqOs3CA" target="_blank">Summary video</a>.
 
 ### Keynotes
 
