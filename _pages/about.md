@@ -11,7 +11,7 @@ I study how international trade and market reforms reshape the organization of f
 
 ### Working Papers
 
-#### Under peer review
+##### Under peer review
 
 <a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115.pdf" target="_blank">Trade, Labor Market Concentration, and Wages</a>. Second-round revision submitted to the <em>American Economic Review</em>. NBER paper <a href="https://www.nber.org/papers/w35018" target="_blank">35018</a>. <a href="https://mayarapfs.github.io/papers/Felix_JMP_20261115_appendix.pdf" target="_blank">Appendix</a>. 
 
