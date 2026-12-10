@@ -21,8 +21,6 @@ I study how international trade and market reforms reshape the organization of f
 
 ##### In preparation for submission
 
-<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://youtu.be/-tK-OqOs3CA" target="_blank">Summary video</a>.
-
 <a href="https://mayarapfs.github.io/papers/Racing_for_Rents.pdf" target="_blank">Racing for Rents: Allocation by Arrival and the Organization of Trade</a>, with Santiago Fernández-Chacón, Jorge Florez and Diego Jiménez-Hernández.
 
 <a href="https://mayarapfs.github.io/papers/Constructing_Structural_Change.pdf" target="_blank">Constructing Structural Change</a>, with Julieta Caunedo and Kristina Manysheva.
@@ -33,6 +31,8 @@ I study how international trade and market reforms reshape the organization of f
 Bobak Pakzad-Hurson. Cowles paper <a href="https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=3923&context=cowles-discussion-paper-series" target="_blank">2517</a>. <a href="https://mayarapfs.github.io/papers/relatorio-de-avaliacao-lei-igualdade-salarial.pdf" target="_blank">Policy brief</a>
 
 <a href="https://mayarapfs.github.io/papers/Support_ScaleUp.pdf" target="_blank">Office Support and Firm Scale-up in Brazil</a>, with Rodimiro Rodrigo.
+
+<a href="https://mayarapfs.github.io/geometry-of-cournot/paper/geometry_of_cournot.pdf" target="_blank">The Geometry of Cournot Competition</a>. <a href="https://github.com/mayarapfs/geometry-of-cournot" target="_blank">Replication package and proofs</a>. <a href="https://youtu.be/-tK-OqOs3CA" target="_blank">Summary video</a>.
 
 ### Publications
 
