@@ -7,7 +7,7 @@ redirect_from:
 - /about.html
 ---
 
-I study how international trade and market reforms reshape the organization of firms and work in Latin America.
+I study how firms and work are organized in Latin America, and how that organization evolves with international trade, market reforms, and structural transformation.
 
 ### Working Papers
 
